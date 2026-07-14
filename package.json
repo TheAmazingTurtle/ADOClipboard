@@ -1,0 +1,11 @@
+{
+  "name": "ado-clipboard-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ADOClipboard browser extension tests",
+  "type": "module",
+  "scripts": {
+    "generate-icons": "node scripts/generate-icons.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">ADOClipboard logo</title>
+  <desc id="desc">A clipboard with Azure DevOps inspired blue connected shapes.</desc>
+  <defs>
+    <linearGradient id="clipboard" x1="30" y1="14" x2="98" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="devops" x1="34" y1="38" x2="96" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0f6cbd"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#0b1220"/>
+  <path d="M39 26h50c8.3 0 15 6.7 15 15v62c0 8.3-6.7 15-15 15H39c-8.3 0-15-6.7-15-15V41c0-8.3 6.7-15 15-15Z" fill="url(#clipboard)"/>
+  <path d="M48 20h32c3.3 0 6 2.7 6 6v10c0 3.3-2.7 6-6 6H48c-3.3 0-6-2.7-6-6V26c0-3.3 2.7-6 6-6Z" fill="#94a3b8"/>
+  <path d="M54 17h20c3.3 0 6 2.7 6 6v2H48v-2c0-3.3 2.7-6 6-6Z" fill="#cbd5e1"/>
+  <path d="M45 78 62 48l21 12-16 30-22-12Z" fill="url(#devops)"/>
+  <path d="M62 48h24l-3 12H62V48Z" fill="#59c7f9"/>
+  <path d="M45 78 33 70l12-20 17-2-17 30Z" fill="#0078d4"/>
+  <path d="M67 90h24L83 60 67 90Z" fill="#005a9e"/>
+  <circle cx="45" cy="78" r="8" fill="#ffffff"/>
+  <circle cx="62" cy="48" r="8" fill="#ffffff"/>
+  <circle cx="83" cy="60" r="8" fill="#ffffff"/>
+  <circle cx="67" cy="90" r="8" fill="#ffffff"/>
+  <path d="M46 105h35" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+</svg>

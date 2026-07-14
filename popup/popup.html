@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ADOClipboard</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup" aria-labelledby="popup-title">
+      <h1 id="popup-title">ADOClipboard</h1>
+      <p class="description">Copy Azure DevOps Query results as formatted links.</p>
+      <div class="actions">
+        <button id="copyButton" type="button">Copy Work Items</button>
+        <button id="recordButton" type="button" class="secondary">Record Long Query</button>
+        <button id="stopButton" type="button" class="secondary" hidden>Stop Recording</button>
+        <button id="clearButton" type="button" class="ghost" hidden>Clear Recording</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">
+        Ready to copy Azure DevOps work items.
+      </p>
+    </main>
+    <script src="../utils/formatter.js"></script>
+    <script src="../utils/url.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
